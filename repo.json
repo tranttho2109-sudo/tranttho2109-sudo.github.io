@@ -1,0 +1,10 @@
+{
+  "origin": "SolidGlass iOS 18 Repo",
+  "label": "SolidGlass iOS 18",
+  "description": "Kho tweak & ứng dụng giao diện iOS 18 cho iOS 6 (iPhone 4S/5 armv7).",
+  "suite": "stable",
+  "version": "1.0",
+  "codename": "ios",
+  "architectures": "iphoneos-arm",
+  "components": "main"
+}

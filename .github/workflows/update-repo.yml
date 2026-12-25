@@ -1,0 +1,43 @@
+name: Update Cydia Repo Metadata
+
+on:
+  push:
+    branches: [ "main", "master" ]
+    paths:
+      - "debs/**"
+      - "repo.json"
+      - "scripts/generate_repo.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-repo:
+    runs-on: ubuntu-22.04
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install dpkg-dev
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y dpkg-dev bzip2 gzip python3
+
+      - name: Generate Packages, Packages.bz2, Packages.gz & Release
+        run: |
+          python3 scripts/generate_repo.py
+          ls -lh Packages Packages.bz2 Packages.gz Release
+
+      - name: Commit updated Cydia repo index
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add Packages Packages.bz2 Packages.gz Release packages.json
+          if git diff --cached --quiet; then
+            echo "No changes to Cydia metadata."
+          else
+            git commit -m "Auto-update Cydia Packages & Release"
+            git push
+          fi

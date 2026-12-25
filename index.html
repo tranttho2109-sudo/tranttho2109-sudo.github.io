@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>SolidGlass iOS 18 — Cydia Repo</title>
+<style>
+  body {
+    margin: 0;
+    padding: 20px 14px 40px 14px;
+    background: #0d0f14;
+    color: #f2f4f8;
+    font-family: -apple-system, "Helvetica Neue", Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  .wrap { max-width: 520px; margin: 0 auto; }
+  .hero {
+    background: #171b24;
+    border: 1px solid rgba(255,255,255,0.12);
+    -webkit-border-radius: 18px;
+    border-radius: 18px;
+    padding: 22px 18px;
+    text-align: center;
+  }
+  .icon {
+    width: 72px;
+    height: 72px;
+    -webkit-border-radius: 16px;
+    border-radius: 16px;
+    margin-bottom: 12px;
+  }
+  h1 { margin: 0 0 6px 0; font-size: 21px; font-weight: 700; }
+  .desc { margin: 0 0 18px 0; font-size: 13px; color: #a5b0c4; line-height: 1.45; }
+  .btn {
+    display: inline-block;
+    background: #0a84ff;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 15px;
+    padding: 12px 24px;
+    -webkit-border-radius: 12px;
+    border-radius: 12px;
+  }
+  .urlbox {
+    margin-top: 14px;
+    padding: 9px 12px;
+    background: #0f1218;
+    border: 1px solid rgba(255,255,255,0.08);
+    -webkit-border-radius: 10px;
+    border-radius: 10px;
+    font-family: monospace;
+    font-size: 12px;
+    color: #8cc4ff;
+    word-break: break-all;
+  }
+  .sec-title {
+    margin: 22px 4px 10px 4px;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #8c97ab;
+    letter-spacing: 0.6px;
+  }
+  .pkg {
+    background: #171b24;
+    border: 1px solid rgba(255,255,255,0.10);
+    -webkit-border-radius: 14px;
+    border-radius: 14px;
+    padding: 13px 15px;
+    margin-bottom: 10px;
+  }
+  .pkg-head { overflow: hidden; margin-bottom: 4px; }
+  .pkg-name { float: left; font-size: 15px; font-weight: 700; color: #ffffff; }
+  .pkg-ver {
+    float: right;
+    font-size: 11px;
+    font-weight: 700;
+    color: #7cc4ff;
+    background: rgba(10,132,255,0.18);
+    padding: 2px 8px;
+    -webkit-border-radius: 8px;
+    border-radius: 8px;
+  }
+  .pkg-desc { font-size: 12.5px; color: #a5b0c4; line-height: 1.4; clear: both; }
+  .note { margin-top: 16px; text-align: center; font-size: 12px; color: #707b8f; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="hero">
+    <img class="icon" src="CydiaIcon.png" alt="Repo Icon">
+    <h1 id="repo-title">SolidGlass iOS 18 Repo</h1>
+    <p class="desc" id="repo-desc">Kho tweak &amp; &#x1ee9;ng d&#x1ee5;ng giao di&#x1ec7;n iOS 18 cho iOS 6 (iPhone 4S/5).</p>
+    <a class="btn" id="cydia-btn" href="#">Th&#x00ea;m v&#x00e0;o Cydia</a>
+    <div class="urlbox" id="repo-url"></div>
+  </div>
+  <div class="sec-title">Danh s&#x00e1;ch g&#x00f3;i hi&#x1ec7;n c&#x00f3;</div>
+  <div id="pkg-list"><div class="pkg"><div class="pkg-desc">&#x0110;ang t&#x1ea3;i danh s&#x00e1;ch g&#x00f3;i...</div></div></div>
+  <div class="note">M&#x1edf; trang n&#x00e0;y b&#x1eb1;ng Safari tr&#x00ea;n iPhone &#x0111;&#x1ec3; th&#x00ea;m ngu&#x1ed3;n 1 ch&#x1ea1;m v&#x00e0;o Cydia.</div>
+</div>
+<script type="text/javascript">
+(function() {
+  var base = window.location.href.split('#')[0].split('?')[0];
+  if (base.indexOf('index.html') !== -1) {
+    base = base.substring(0, base.lastIndexOf('/') + 1);
+  }
+  if (base.charAt(base.length - 1) !== '/') base += '/';
+  document.getElementById('repo-url').innerHTML = base;
+  document.getElementById('cydia-btn').href = 'cydia://url/https://cydia.saurik.com/api/share#?source=' + encodeURIComponent(base);
+
+  var xhr = new XMLHttpRequest();
+  xhr.open('GET', 'packages.json?t=' + (new Date().getTime()), true);
+  xhr.onreadystatechange = function() {
+    if (xhr.readyState === 4) {
+      var listEl = document.getElementById('pkg-list');
+      if (xhr.status === 200) {
+        try {
+          var data = JSON.parse(xhr.responseText);
+          if (data.origin) document.getElementById('repo-title').innerHTML = data.origin;
+          if (data.description) document.getElementById('repo-desc').innerHTML = data.description;
+          var pkgs = data.packages || [];
+          if (!pkgs.length) {
+            listEl.innerHTML = '<div class="pkg"><div class="pkg-desc">Ch&#x01b0;a c&#x00f3; g&#x00f3;i .deb n&#x00e0;o trong th&#x01b0; m&#x1ee5;c debs/.</div></div>';
+            return;
+          }
+          var html = '';
+          for (var i = 0; i < pkgs.length; i++) {
+            var p = pkgs[i];
+            html += '<div class="pkg">'
+              + '<div class="pkg-head"><span class="pkg-name">' + p.name + '</span><span class="pkg-ver">v' + p.version + '</span></div>'
+              + '<div class="pkg-desc">' + p.description + '</div>'
+              + '</div>';
+          }
+          listEl.innerHTML = html;
+        } catch (e) {
+          listEl.innerHTML = '<div class="pkg"><div class="pkg-desc">Kh&#x00f4;ng &#x0111;&#x1ecd;c &#x0111;&#x01b0;&#x1ee3;c danh s&#x00e1;ch g&#x00f3;i.</div></div>';
+        }
+      } else {
+        listEl.innerHTML = '<div class="pkg"><div class="pkg-desc">Th&#x00ea;m ngu&#x1ed3;n v&#x00e0;o Cydia &#x0111;&#x1ec3; xem c&#x00e1;c g&#x00f3;i c&#x00e0;i &#x0111;&#x1eb7;t.</div></div>';
+      }
+    }
+  };
+  xhr.send();
+})();
+</script>
+</body>
+</html>

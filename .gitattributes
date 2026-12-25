@@ -1,0 +1,11 @@
+* text=auto eol=lf
+*.py text eol=lf
+*.json text eol=lf
+*.html text eol=lf
+*.yml text eol=lf
+Packages text eol=lf
+Release text eol=lf
+*.deb binary
+*.bz2 binary
+*.gz binary
+*.png binary
