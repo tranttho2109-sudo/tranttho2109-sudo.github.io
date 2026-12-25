@@ -1,4 +1,4 @@
-name: Update Cydia Repo Metadata
+name: Update Cydia Repo
 
 on:
   push:
@@ -6,7 +6,7 @@ on:
     paths:
       - "debs/**"
       - "repo.json"
-      - "scripts/generate_repo.py"
+      - ".github/scripts/generate_repo.py"
   workflow_dispatch:
 
 permissions:
@@ -25,19 +25,19 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y dpkg-dev bzip2 gzip python3
 
-      - name: Generate Packages, Packages.bz2, Packages.gz & Release
+      - name: Rebuild Cydia APT index & package list
         run: |
-          python3 scripts/generate_repo.py
+          python3 .github/scripts/generate_repo.py
           ls -lh Packages Packages.bz2 Packages.gz Release
 
-      - name: Commit updated Cydia repo index
+      - name: Commit updated metadata
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add Packages Packages.bz2 Packages.gz Release packages.json
+          git add Packages Packages.bz2 Packages.gz Release index.html README.md
           if git diff --cached --quiet; then
-            echo "No changes to Cydia metadata."
+            echo "Repo metadata already up to date."
           else
-            git commit -m "Auto-update Cydia Packages & Release"
+            git commit -m "chore: update Cydia repo index"
             git push
           fi

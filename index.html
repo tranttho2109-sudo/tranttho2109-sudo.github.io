@@ -70,7 +70,7 @@
     padding: 13px 15px;
     margin-bottom: 10px;
   }
-  .pkg-head { overflow: hidden; margin-bottom: 4px; }
+  .pkg-head { overflow: hidden; margin-bottom: 3px; }
   .pkg-name { float: left; font-size: 15px; font-weight: 700; color: #ffffff; }
   .pkg-ver {
     float: right;
@@ -82,7 +82,8 @@
     -webkit-border-radius: 8px;
     border-radius: 8px;
   }
-  .pkg-desc { font-size: 12.5px; color: #a5b0c4; line-height: 1.4; clear: both; }
+  .pkg-meta { font-size: 11.5px; color: #7b879c; margin-bottom: 4px; clear: both; }
+  .pkg-desc { font-size: 12.5px; color: #a5b0c4; line-height: 1.4; }
   .note { margin-top: 16px; text-align: center; font-size: 12px; color: #707b8f; }
 </style>
 </head>
@@ -90,58 +91,43 @@
 <div class="wrap">
   <div class="hero">
     <img class="icon" src="CydiaIcon.png" alt="Repo Icon">
-    <h1 id="repo-title">SolidGlass iOS 18 Repo</h1>
-    <p class="desc" id="repo-desc">Kho tweak &amp; &#x1ee9;ng d&#x1ee5;ng giao di&#x1ec7;n iOS 18 cho iOS 6 (iPhone 4S/5).</p>
-    <a class="btn" id="cydia-btn" href="#">Th&#x00ea;m v&#x00e0;o Cydia</a>
-    <div class="urlbox" id="repo-url"></div>
+    <h1>SolidGlass iOS 18 Repo</h1>
+    <p class="desc">Kho tweak &amp; ứng dụng giao diện iOS 18 cho iOS 6 (iPhone 4S/5 armv7).</p>
+    <a class="btn" id="cydia-btn" href="cydia://url/https://cydia.saurik.com/api/share#?source=https%3A%2F%2Ftranttho2109-sudo.github.io%2F">Thêm vào Cydia</a>
+    <div class="urlbox" id="repo-url">https://tranttho2109-sudo.github.io/</div>
   </div>
-  <div class="sec-title">Danh s&#x00e1;ch g&#x00f3;i hi&#x1ec7;n c&#x00f3;</div>
-  <div id="pkg-list"><div class="pkg"><div class="pkg-desc">&#x0110;ang t&#x1ea3;i danh s&#x00e1;ch g&#x00f3;i...</div></div></div>
-  <div class="note">M&#x1edf; trang n&#x00e0;y b&#x1eb1;ng Safari tr&#x00ea;n iPhone &#x0111;&#x1ec3; th&#x00ea;m ngu&#x1ed3;n 1 ch&#x1ea1;m v&#x00e0;o Cydia.</div>
+  <div class="sec-title">Danh sách gói hiện có</div>
+<!-- PACKAGES_START -->
+  <div class="pkg">
+    <div class="pkg-head"><span class="pkg-name">iOS18Suite</span><span class="pkg-ver">v1.0.20</span></div>
+    <div class="pkg-meta">Tweaks &middot; 5.4 MB</div>
+    <div class="pkg-desc">Complete iOS 18 experience for iOS 6 (iPhone 4S/5).</div>
+  </div>
+  <div class="pkg">
+    <div class="pkg-head"><span class="pkg-name">Music18</span><span class="pkg-ver">v2.5.11</span></div>
+    <div class="pkg-meta">Tweaks &middot; 254 KB</div>
+    <div class="pkg-desc">Authentic iOS 18 OLED Apple Music UI for iOS 6.</div>
+  </div>
+  <div class="pkg">
+    <div class="pkg-head"><span class="pkg-name">Weather18</span><span class="pkg-ver">v1.0.8</span></div>
+    <div class="pkg-meta">Tweaks &middot; 121 KB</div>
+    <div class="pkg-desc">Standalone iOS 18 Weather UI for iOS 6 with live Open-Meteo 10-day forecasts and animated skies.</div>
+  </div>
+  <div class="pkg">
+    <div class="pkg-head"><span class="pkg-name">YouTube18</span><span class="pkg-ver">v1.0.1</span></div>
+    <div class="pkg-meta">Multimedia &middot; 109 KB</div>
+    <div class="pkg-desc">Modern iOS 18 style YouTube client for iOS 6 (iPhone 4/4S/5).</div>
+  </div>
+<!-- PACKAGES_END -->
+  <div class="note">Mở trang này bằng Safari trên iPhone để thêm nguồn 1 chạm vào Cydia.</div>
 </div>
 <script type="text/javascript">
 (function() {
   var base = window.location.href.split('#')[0].split('?')[0];
-  if (base.indexOf('index.html') !== -1) {
-    base = base.substring(0, base.lastIndexOf('/') + 1);
-  }
+  if (base.indexOf('index.html') !== -1) base = base.substring(0, base.lastIndexOf('/') + 1);
   if (base.charAt(base.length - 1) !== '/') base += '/';
   document.getElementById('repo-url').innerHTML = base;
   document.getElementById('cydia-btn').href = 'cydia://url/https://cydia.saurik.com/api/share#?source=' + encodeURIComponent(base);
-
-  var xhr = new XMLHttpRequest();
-  xhr.open('GET', 'packages.json?t=' + (new Date().getTime()), true);
-  xhr.onreadystatechange = function() {
-    if (xhr.readyState === 4) {
-      var listEl = document.getElementById('pkg-list');
-      if (xhr.status === 200) {
-        try {
-          var data = JSON.parse(xhr.responseText);
-          if (data.origin) document.getElementById('repo-title').innerHTML = data.origin;
-          if (data.description) document.getElementById('repo-desc').innerHTML = data.description;
-          var pkgs = data.packages || [];
-          if (!pkgs.length) {
-            listEl.innerHTML = '<div class="pkg"><div class="pkg-desc">Ch&#x01b0;a c&#x00f3; g&#x00f3;i .deb n&#x00e0;o trong th&#x01b0; m&#x1ee5;c debs/.</div></div>';
-            return;
-          }
-          var html = '';
-          for (var i = 0; i < pkgs.length; i++) {
-            var p = pkgs[i];
-            html += '<div class="pkg">'
-              + '<div class="pkg-head"><span class="pkg-name">' + p.name + '</span><span class="pkg-ver">v' + p.version + '</span></div>'
-              + '<div class="pkg-desc">' + p.description + '</div>'
-              + '</div>';
-          }
-          listEl.innerHTML = html;
-        } catch (e) {
-          listEl.innerHTML = '<div class="pkg"><div class="pkg-desc">Kh&#x00f4;ng &#x0111;&#x1ecd;c &#x0111;&#x01b0;&#x1ee3;c danh s&#x00e1;ch g&#x00f3;i.</div></div>';
-        }
-      } else {
-        listEl.innerHTML = '<div class="pkg"><div class="pkg-desc">Th&#x00ea;m ngu&#x1ed3;n v&#x00e0;o Cydia &#x0111;&#x1ec3; xem c&#x00e1;c g&#x00f3;i c&#x00e0;i &#x0111;&#x1eb7;t.</div></div>';
-      }
-    }
-  };
-  xhr.send();
 })();
 </script>
 </body>
