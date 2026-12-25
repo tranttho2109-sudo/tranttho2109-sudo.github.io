@@ -1,4 +1,4 @@
-# Pluvia — Cydia Repo
+# Pluvia repo
 
 Kho tweak & ứng dụng giao diện iOS 18 cho **iOS 6 (iPhone 4S / 5 — `armv7`)**.
 
