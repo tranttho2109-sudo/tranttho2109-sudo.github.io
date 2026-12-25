@@ -1,0 +1,20 @@
+Origin: SolidGlass iOS 18 Repo
+Label: SolidGlass iOS 18
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm
+Components: main
+Description: Kho tweak & ứng dụng giao diện iOS 18 cho iOS 6 (iPhone 4S/5 armv7).
+MD5Sum:
+ a0a50dcc9b19f33c6de84957586ec30f 3054 Packages
+ 55d20a22be128bdd0fba2a2101558092 1393 Packages.bz2
+ eac3886a956d91d7ed98239996141c8c 1257 Packages.gz
+SHA1:
+ e00724f81363a70196ed0a8393c013af79863284 3054 Packages
+ c3bd881d5d94f717235cd8261c17300fa4e18636 1393 Packages.bz2
+ 27d2cd693bb947a5043abba21d932422455ff4a9 1257 Packages.gz
+SHA256:
+ f31c9300f022bdefac1ae22624d31d247551a3632935174426bed459343185a9 3054 Packages
+ 5228a8cde763f3a8b4ec1f52327018c53c3d9452821b5abad991c3d9729e3fe0 1393 Packages.bz2
+ 5579044fca6ba9229addd7066bae960a6f757c513ed3446a5eb7947942f817cf 1257 Packages.gz
