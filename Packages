@@ -38,18 +38,18 @@ Author: Pluvia
 Name: Music18
 
 Package: com.pluvia21.tokclassic6
-Version: 1.0.10
+Version: 1.0.11
 Architecture: iphoneos-arm
 Maintainer: Pluvia
-Installed-Size: 1124
+Installed-Size: 1144
 Depends: firmware (>= 6.0)
 Conflicts: com.solidglass.tokclassic6
 Replaces: com.solidglass.tokclassic6
-Filename: debs/com.pluvia21.tokclassic6_1.0.10_iphoneos-arm.deb
-Size: 590192
-MD5sum: 3cff004d5ea38dd70053fbcc9b019d1a
-SHA1: dd9fce2ab5462a3ae5b70f37ec79a8e26f6b2c74
-SHA256: 9c0fbf254a32873cc4f8f4ecb0aa287b8f2e448d13908180bfe54570e30ac837
+Filename: debs/com.pluvia21.tokclassic6_1.0.11_iphoneos-arm.deb
+Size: 597444
+MD5sum: 475c9c1dc5c538b36ac87250c180e73c
+SHA1: 66277c7e6c2c7a4ab4dae2688b3acf4cb6032014
+SHA256: c930d63684fdb57fa6aecea916c286a577d58f3be520ceea7f79e49dfcaa9222
 Section: Multimedia
 Description: Classic iOS 6 skeuomorphic TikTok client for iPhone 4S/5 with bundled mbedTLS (TLS 1.2/1.3), native WebP decoding, localhost MP4 streaming bridge, QR code / sessionid login, Discover, and Favorites.
 Author: Pluvia

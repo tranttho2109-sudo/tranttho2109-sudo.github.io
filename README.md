@@ -11,7 +11,7 @@ Tweak linh tinh nghịch ngợm làm cho vui của Pluvia.
 | :--- | :--- | :--- | :--- |
 | **iOS18Suite** (`com.pluvia21.ios18suite`) | `v1.0.20` | Tweaks | 5.4 MB |
 | **Music18** (`com.pluvia21.music18`) | `v2.5.11` | Tweaks | 254 KB |
-| **TikTok** (`com.pluvia21.tokclassic6`) | `v1.0.10` | Multimedia | 576 KB |
+| **TikTok** (`com.pluvia21.tokclassic6`) | `v1.0.11` | Multimedia | 583 KB |
 | **Weather18** (`com.pluvia21.weather18`) | `v1.0.8` | Tweaks | 121 KB |
 | **YouTube18** (`com.pluvia21.youtube18`) | `v1.0.1` | Multimedia | 109 KB |
 <!-- PACKAGES_END -->
