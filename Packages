@@ -38,16 +38,16 @@ Author: SolidGlass26
 Name: Music18
 
 Package: com.solidglass.tokclassic6
-Version: 1.0.0
+Version: 1.0.1
 Architecture: iphoneos-arm
 Maintainer: SolidGlass26
 Installed-Size: 928
 Depends: firmware (>= 6.0)
-Filename: debs/com.solidglass.tokclassic6_1.0.0_iphoneos-arm.deb
-Size: 486490
-MD5sum: 70daada6a84dbb3072470daad047a030
-SHA1: bf8d6c526e9ccdf154378ebe62a322269963fc4f
-SHA256: d10e4666e2585ebd339d5d118f8fd69ed9c60546765592a46614964358625e0e
+Filename: debs/com.solidglass.tokclassic6_1.0.1_iphoneos-arm.deb
+Size: 487820
+MD5sum: 5fd54eecdd8c9abe8c8443e7896d59a4
+SHA1: 31ffa7c7659fbbd47df57dddacf8242615aa033f
+SHA256: db749867b91c93e42f7722dc85cbe907cddf8ca812978542804e87ae021fdb7c
 Section: Multimedia
 Description: Classic iOS 6 skeuomorphic TikTok client for iPhone 4S/5 with bundled mbedTLS (TLS 1.2/1.3), native WebP decoding, localhost MP4 streaming bridge, QR code / sessionid login, Discover, and Favorites.
 Author: SolidGlass26
