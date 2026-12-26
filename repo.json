@@ -1,7 +1,9 @@
 {
   "origin": "Pluvia repo",
   "label": "Pluvia repo",
-  "description": "Kho tweak & ứng dụng giao diện iOS 18 cho iOS 6 (iPhone 4S/5 armv7).",
+  "description": "Tweak linh tinh nghịch ngợm làm cho vui của Pluvia",
+  "author": "Pluvia",
+  "maintainer": "Pluvia",
   "suite": "stable",
   "version": "1.0",
   "codename": "ios",

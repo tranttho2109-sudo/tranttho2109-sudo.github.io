@@ -65,6 +65,16 @@ def main():
 
     packages_raw = packages_raw.replace(b"Filename: ./debs/", b"Filename: debs/")
 
+    author_override = cfg.get("author")
+    maintainer_override = cfg.get("maintainer")
+    if author_override or maintainer_override:
+        pkg_text = packages_raw.decode("utf-8", "ignore")
+        if author_override:
+            pkg_text = re.sub(r"(?m)^Author:\s*.*$", f"Author: {author_override}", pkg_text)
+        if maintainer_override:
+            pkg_text = re.sub(r"(?m)^Maintainer:\s*.*$", f"Maintainer: {maintainer_override}", pkg_text)
+        packages_raw = pkg_text.encode("utf-8")
+
     bz2_data = bz2.compress(packages_raw, compresslevel=9)
     gz_data = gzip.compress(packages_raw, compresslevel=9, mtime=0)
 

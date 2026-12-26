@@ -1,6 +1,6 @@
 # Pluvia repo
 
-Kho tweak & ứng dụng giao diện iOS 18 cho **iOS 6 (iPhone 4S / 5 — `armv7`)**.
+Tweak linh tinh nghịch ngợm làm cho vui của Pluvia.
 
 - **Link thêm vào Cydia**: `https://tranttho2109-sudo.github.io/`
 
