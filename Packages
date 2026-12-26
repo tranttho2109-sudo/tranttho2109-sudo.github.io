@@ -1,87 +1,87 @@
 Package: com.solidglass.ios18suite
 Version: 1.0.20
 Architecture: iphoneos-arm
-Maintainer: SolidGlass26
+Maintainer: Pluvia
 Installed-Size: 8356
 Depends: mobilesubstrate, preferenceloader
 Conflicts: com.solidglass.lockmusic18, com.solidglass.passcode18, com.solidglass.homewidgets18, com.solidglass.switcher6, com.solidglass.liquidglassfolders6, com.solidglass.liquidglassdock6, com.solidglass.volume18
 Replaces: com.solidglass.lockmusic18, com.solidglass.passcode18, com.solidglass.homewidgets18, com.solidglass.switcher6, com.solidglass.liquidglassfolders6, com.solidglass.liquidglassdock6, com.solidglass.volume18
 Filename: debs/com.solidglass.ios18suite_1.0.20_iphoneos-arm.deb
-Size: 5619908
-MD5sum: d6dac83e84a2ad4ac24eeb1dcd5c8e6c
-SHA1: d3f400d59f4656077f020299567864cae0207826
-SHA256: 07196bf86af7f851a18b4554674830e6947cdcb04dc64a659bc28bda2592719b
+Size: 5619918
+MD5sum: 2b0a43dbb9eeefce6bb0e9c44b6daf32
+SHA1: d23c6b7eb56322269791b33afb90d55beb629460
+SHA256: 3e81307861d21fb2751366080de7f975bd7ae34301fe635a0c75ef20b16defb9
 Section: Tweaks
 Description: Complete iOS 18 experience for iOS 6 (iPhone 4S/5).
  Combines LockMusic18 (Lock Screen, Notification Center, Control Center,
  Passcode18, Alarm UI), HomeWidgets18, Switcher6, LiquidGlassFolders6,
  LiquidGlassDock6, Volume18, unified Settings, and iOS18Sounds theme.
-Author: SolidGlass26
+Author: Pluvia
 Name: iOS18Suite
 
 Package: com.solidglass.music18
 Version: 2.5.11
 Architecture: iphoneos-arm
-Maintainer: SolidGlass26
+Maintainer: Pluvia
 Installed-Size: 552
 Depends: mobilesubstrate
 Conflicts: com.solidglass.glassmusic6
 Replaces: com.solidglass.glassmusic6
 Filename: debs/com.solidglass.music18_2.5.11_iphoneos-arm.deb
-Size: 259952
-MD5sum: c0c7a8352934dac819a10fa5005abed0
-SHA1: 0bc5d82d214b73edf518bf70801a0851a2a31e22
-SHA256: e8e07bfdcb5e8b5df741354efe94e2dee618443b19d00861e156ebc78e1babb8
+Size: 259966
+MD5sum: 72036f2787c293e597dcb7499f6e34fd
+SHA1: ca583aedf2b134ad21ad4f547443239ec249a2bd
+SHA256: 61480d12dc6195d6ed2c6e9d3c0b8ed5f92621178de14ef2c6848b51f670321a
 Section: Tweaks
 Description: Modern iOS 18 Apple Music Dark Mode, dynamic blurred Now Playing, LRC karaoke lyrics, and fluid Mini Player for iOS 6.
-Author: SolidGlass26
+Author: Pluvia
 Name: Music18
 
 Package: com.solidglass.tokclassic6
 Version: 1.0.9
 Architecture: iphoneos-arm
-Maintainer: SolidGlass26
+Maintainer: Pluvia
 Installed-Size: 1076
 Depends: firmware (>= 6.0)
 Filename: debs/com.solidglass.tokclassic6_1.0.9_iphoneos-arm.deb
-Size: 561310
-MD5sum: 58b7165d52f81a21f1ea84e44958cd3d
-SHA1: 8f86fcc652e46627cb1f76bd43ecc9b12fab086c
-SHA256: a473c0b103bd256d1b7f5bcd75a203056f92e7589a1e883e58785c8bdac56fd9
+Size: 561314
+MD5sum: 2a7c33b77cb699c3f65840def103e58f
+SHA1: a9df11f9a803b9f036f18dded540bfb6863c338a
+SHA256: c41613bfc615fdf47c201666d2677a28614037179d8dec1e39387c745cffe4f5
 Section: Multimedia
 Description: Classic iOS 6 skeuomorphic TikTok client for iPhone 4S/5 with bundled mbedTLS (TLS 1.2/1.3), native WebP decoding, localhost MP4 streaming bridge, QR code / sessionid login, Discover, and Favorites.
-Author: SolidGlass26
+Author: Pluvia
 Name: TikTok
 
 Package: com.solidglass.weather18
 Version: 1.0.8
 Architecture: iphoneos-arm
-Maintainer: SolidGlass26
+Maintainer: Pluvia
 Installed-Size: 280
 Depends: mobilesubstrate
 Filename: debs/com.solidglass.weather18_1.0.8_iphoneos-arm.deb
-Size: 124200
-MD5sum: da6be5660c53a722226e83e5dfec4938
-SHA1: 6bf0d325209676a13553414da0d2a9e4551269a6
-SHA256: 0ab54b7f374e7c0eac5388b4ecc8b043d18cbc43795b0753474e43300632bc7c
+Size: 124214
+MD5sum: b9641e4f254a657f1fc2ebb655aae4d1
+SHA1: f80af6a7bfd773edbd87cb3da490bc9c1f800b85
+SHA256: 05a5ce435f1632bbe6d6d23815cc0cee502dbc1233d78523a5568cf88e3926a2
 Section: Tweaks
 Description: Standalone iOS 18 Weather UI for iOS 6 with live Open-Meteo 10-day forecasts, in-app city search, GPS location, and dynamic animated skies.
-Author: SolidGlass26
+Author: Pluvia
 Name: Weather18
 
 Package: com.solidglass.youtube18
 Version: 1.0.1
 Architecture: iphoneos-arm
-Maintainer: SolidGlass26
+Maintainer: Pluvia
 Installed-Size: 280
 Depends: firmware (>= 6.0)
 Filename: debs/com.solidglass.youtube18_1.0.1_iphoneos-arm.deb
-Size: 112094
-MD5sum: dcbefde1c4ec0db1154f9633d9095963
-SHA1: 247da49720b774f61b08720c3045a581b4b7272f
-SHA256: 3210f7e91ac02028de9ca195ad1a3ea7751055a46ccadd21ce0fdb52e6134f32
+Size: 112100
+MD5sum: 10636f3ecde534c460a92a7d24057827
+SHA1: 28ed7a14b41c5e2478779b3c0e25bd1e143244c5
+SHA256: eb96a5125a7a177d5fe815e5826adfd7c809ea330628b619d2afc1336da7cb5a
 Section: Multimedia
 Description: Modern iOS 18 style YouTube client for iOS 6 (iPhone 4/4S/5) with TubeRepair backend, OLED dark/light themes, mini-player, background audio, Lock Screen controls, and fullscreen landscape playback.
-Author: SolidGlass26
+Author: Pluvia
 Name: YouTube18
 

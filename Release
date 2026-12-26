@@ -5,16 +5,16 @@ Version: 1.0
 Codename: ios
 Architectures: iphoneos-arm
 Components: main
-Description: Kho tweak & ứng dụng giao diện iOS 18 cho iOS 6 (iPhone 4S/5 armv7).
+Description: Tweak linh tinh nghịch ngợm làm cho vui của Pluvia
 MD5Sum:
- bfa615816dcb86107cb8132757828980 3711 Packages
- 16098ffa6fbe38217c13d5319e2cec2a 1667 Packages.bz2
- fa20627c3f5faf2d0d916a73152edce6 1518 Packages.gz
+ 9b87fdf445fa4fce500bbb542e5b0646 3651 Packages
+ 6282658a1e4c98755e4eba07755a57ea 1668 Packages.bz2
+ 15642a90c81e7c1382d2facd48d94381 1520 Packages.gz
 SHA1:
- 3c2ad40e19b5f777c226911dee2a2d5f8e2020e4 3711 Packages
- b9f28d445242689779b05747b36159b166a26179 1667 Packages.bz2
- c578cbe6eb4e8d6aa8e914e340f12d754266da27 1518 Packages.gz
+ d70a3ff30055c5826d5680856c6c8ac2cee00035 3651 Packages
+ ec27a0d4ef4aae5c1c632d9d12070863a95745cf 1668 Packages.bz2
+ 6300c4ea80273878638b37e9c2dbd491a716b593 1520 Packages.gz
 SHA256:
- c3fcaf713e51d262fc176b8080c37f10b806fcd51f2e0d9803f12a1962214412 3711 Packages
- 1b1569c29b08bd8e320b1a2c3561ef8f5b0bf049642870a24e8c4836a7d15d59 1667 Packages.bz2
- 64f418f929684ae48e0b7caebb27113c6282e27a54ad5afc3ac76446af11bab9 1518 Packages.gz
+ e5ca5a6f7f53a0073378755ad05f3b2a2e02526c84146dacfe7979d9c7ab9f4d 3651 Packages
+ 230e2731b720537f9df5e74f81c4edfacbacded419f1ffdf09790e78d0bb3f57 1668 Packages.bz2
+ 22ba8a1e491cbad85d334d242bca7e5a09bc197e4ffef2f872f0a32408ec704d 1520 Packages.gz
