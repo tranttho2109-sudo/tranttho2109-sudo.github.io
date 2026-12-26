@@ -9,11 +9,11 @@ Tweak linh tinh nghịch ngợm làm cho vui của Pluvia.
 <!-- PACKAGES_START -->
 | Gói | Phiên bản | Danh mục | Dung lượng |
 | :--- | :--- | :--- | :--- |
-| **iOS18Suite** (`com.solidglass.ios18suite`) | `v1.0.20` | Tweaks | 5.4 MB |
-| **Music18** (`com.solidglass.music18`) | `v2.5.11` | Tweaks | 254 KB |
-| **TikTok** (`com.solidglass.tokclassic6`) | `v1.0.9` | Multimedia | 548 KB |
-| **Weather18** (`com.solidglass.weather18`) | `v1.0.8` | Tweaks | 121 KB |
-| **YouTube18** (`com.solidglass.youtube18`) | `v1.0.1` | Multimedia | 109 KB |
+| **iOS18Suite** (`com.pluvia21.ios18suite`) | `v1.0.20` | Tweaks | 5.4 MB |
+| **Music18** (`com.pluvia21.music18`) | `v2.5.11` | Tweaks | 254 KB |
+| **TikTok** (`com.pluvia21.tokclassic6`) | `v1.0.9` | Multimedia | 548 KB |
+| **Weather18** (`com.pluvia21.weather18`) | `v1.0.8` | Tweaks | 121 KB |
+| **YouTube18** (`com.pluvia21.youtube18`) | `v1.0.1` | Multimedia | 109 KB |
 <!-- PACKAGES_END -->
 
 ## Cách cập nhật gói mới
