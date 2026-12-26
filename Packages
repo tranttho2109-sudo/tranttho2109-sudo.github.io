@@ -37,6 +37,22 @@ Description: Modern iOS 18 Apple Music Dark Mode, dynamic blurred Now Playing, L
 Author: SolidGlass26
 Name: Music18
 
+Package: com.solidglass.tokclassic6
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: SolidGlass26
+Installed-Size: 928
+Depends: firmware (>= 6.0)
+Filename: debs/com.solidglass.tokclassic6_1.0.0_iphoneos-arm.deb
+Size: 486490
+MD5sum: 70daada6a84dbb3072470daad047a030
+SHA1: bf8d6c526e9ccdf154378ebe62a322269963fc4f
+SHA256: d10e4666e2585ebd339d5d118f8fd69ed9c60546765592a46614964358625e0e
+Section: Multimedia
+Description: Classic iOS 6 skeuomorphic TikTok client for iPhone 4S/5 with bundled mbedTLS (TLS 1.2/1.3), native WebP decoding, localhost MP4 streaming bridge, QR code / sessionid login, Discover, and Favorites.
+Author: SolidGlass26
+Name: TikTok
+
 Package: com.solidglass.weather18
 Version: 1.0.8
 Architecture: iphoneos-arm
