@@ -1,16 +1,16 @@
 Package: com.pluvia21.ios18suite
-Version: 1.0.27
+Version: 1.0.28
 Architecture: iphoneos-arm
 Maintainer: Pluvia
-Installed-Size: 8444
+Installed-Size: 8448
 Depends: mobilesubstrate, preferenceloader
 Conflicts: com.solidglass.lockmusic18, com.solidglass.passcode18, com.solidglass.homewidgets18, com.solidglass.switcher6, com.solidglass.liquidglassfolders6, com.solidglass.liquidglassdock6, com.solidglass.volume18, com.solidglass.ios18suite
 Replaces: com.solidglass.lockmusic18, com.solidglass.passcode18, com.solidglass.homewidgets18, com.solidglass.switcher6, com.solidglass.liquidglassfolders6, com.solidglass.liquidglassdock6, com.solidglass.volume18, com.solidglass.ios18suite
-Filename: debs/com.pluvia21.ios18suite_1.0.27_iphoneos-arm.deb
-Size: 5656968
-MD5sum: 5afffd94e662525f5c0cf391838cc9c8
-SHA1: 66e3e6c45ba6ece3be2ec5497321bbb4fce62331
-SHA256: 03e08292643af33a85a64b2408c8cf8de19e50aa9cb4c6211a6cd0a0043cd9e4
+Filename: debs/com.pluvia21.ios18suite_1.0.28_iphoneos-arm.deb
+Size: 5659060
+MD5sum: 3745cb9e96992362b7cef0355f3a38bf
+SHA1: 12031af91ec1a2ae65dda89e028709008d2a5689
+SHA256: b104ec8aa8ddf571d62836b07485b4852191371a884cd85df566c3eeb2ad460d
 Section: Tweaks
 Description: Complete iOS 18 experience for iOS 6 (iPhone 4S/5).
  Combines LockMusic18 (Lock Screen, Notification Center, Control Center,
