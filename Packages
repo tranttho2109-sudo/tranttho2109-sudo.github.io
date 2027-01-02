@@ -1,16 +1,16 @@
 Package: com.pluvia21.ios18suite
-Version: 1.0.31
+Version: 1.0.32
 Architecture: iphoneos-arm
 Maintainer: Pluvia
 Installed-Size: 8472
 Depends: mobilesubstrate, preferenceloader
 Conflicts: com.solidglass.lockmusic18, com.solidglass.passcode18, com.solidglass.homewidgets18, com.solidglass.switcher6, com.solidglass.liquidglassfolders6, com.solidglass.liquidglassdock6, com.solidglass.volume18, com.solidglass.ios18suite
 Replaces: com.solidglass.lockmusic18, com.solidglass.passcode18, com.solidglass.homewidgets18, com.solidglass.switcher6, com.solidglass.liquidglassfolders6, com.solidglass.liquidglassdock6, com.solidglass.volume18, com.solidglass.ios18suite
-Filename: debs/com.pluvia21.ios18suite_1.0.31_iphoneos-arm.deb
-Size: 5690950
-MD5sum: f9aae76d5cf953b3d6446cb80a915a63
-SHA1: 7324e997f042933f40b573852b228988e0b1eb07
-SHA256: 12b5a869112c65c62924a37260a84194d2351f57d12dd6f3a44bbdffb9f4620b
+Filename: debs/com.pluvia21.ios18suite_1.0.32_iphoneos-arm.deb
+Size: 5691672
+MD5sum: b86a8a758904e4c1f65333dfe8a42817
+SHA1: 03fc6e1294c1e9f33e3e6715e74579935482f482
+SHA256: 341bec2f71855524b1a037a8f6b75dafb0e29d4519d8de6cf0d4511b398aa5a8
 Section: Tweaks
 Description: Complete iOS 18 experience for iOS 6 (iPhone 4S/5).
  Combines LockMusic18 (Lock Screen, Notification Center, Control Center,
@@ -20,18 +20,18 @@ Author: Pluvia
 Name: iOS18Suite
 
 Package: com.pluvia21.music18
-Version: 2.5.11
+Version: 2.5.12
 Architecture: iphoneos-arm
 Maintainer: Pluvia
 Installed-Size: 552
 Depends: mobilesubstrate
 Conflicts: com.solidglass.glassmusic6, com.solidglass.music18
 Replaces: com.solidglass.glassmusic6, com.solidglass.music18
-Filename: debs/com.pluvia21.music18_2.5.11_iphoneos-arm.deb
-Size: 259974
-MD5sum: 808cd4b1b624a438c5b392f889d4a1e5
-SHA1: 95844197eb0c19c3ee0cbe916575c138b44cbbbe
-SHA256: ed1097920c10341bc20d81a209106645b9fa57e6b14c927b63e4803288f74afe
+Filename: debs/com.pluvia21.music18_2.5.12_iphoneos-arm.deb
+Size: 264594
+MD5sum: 9547a67a4f338624a75e16cfa215c01c
+SHA1: cfc13d62f00d21d036e03da86d661ddb6690e0dc
+SHA256: e366c4668c82b0214e6db95c85becc7e6c0e1b4b7760ca9abcf22daa041aa433
 Section: Tweaks
 Description: Modern iOS 18 Apple Music Dark Mode, dynamic blurred Now Playing, LRC karaoke lyrics, and fluid Mini Player for iOS 6.
 Author: Pluvia
